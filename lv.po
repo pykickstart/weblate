@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2019-05-28 10:37-0400\n"
-"PO-Revision-Date: 2026-11-23 18:18+0000\n"
+"PO-Revision-Date: 2026-12-03 16:50+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/"
 "pykickstart/rhel7-branch/lv/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12\n"
 
 #: ../pykickstart/base.py:187
 #, python-format
@@ -30,7 +30,7 @@ msgid ""
 msgstr ""
 "Tiek ignorēta novecojusi komanda %(lineno)s. rindā:  komanda %(cmd)s ir "
 "novecojusi un vairs neko nedara.  Tā var tikt noņemta nākamajos laidienos, "
-"un tad kickstart izraisīs fatālu kļūdu.  Lūdzu, izmainiet kickstart failu, "
+"un tad kickstart izraisīs fatālu kļūdu.  Lūdzu, izmainiet kickstart datni, "
 "lai noņemtu šo komandu."
 
 #: ../pykickstart/base.py:418
@@ -46,17 +46,17 @@ msgstr "Neatļauts URL %%ksappend: %s"
 #: ../pykickstart/parser.py:93
 #, python-format
 msgid "Unable to open %%ksappend file: %s"
-msgstr "Neizdodas atvērt %%ksappend failu: %s"
+msgstr "Neizdodas atvērt %%ksappend datņu: %s"
 
 #: ../pykickstart/parser.py:99 ../pykickstart/parser.py:101
 #, python-format
 msgid "Unable to open %%ksappend file"
-msgstr "Neizdodas atvērt %%ksappend failu"
+msgstr "Neizdodas atvērt %%ksappend datņu"
 
 #: ../pykickstart/parser.py:134 ../pykickstart/parser.py:762
 #, python-format
 msgid "Unable to open input kickstart file: %s"
-msgstr "Neizdodas atvērt ievades kickstart failu: %s"
+msgstr "Neizdodas atvērt ievades kickstart datni: %s"
 
 #: ../pykickstart/parser.py:385
 msgid "Group cannot specify both --nodefaults and --optional"
@@ -127,7 +127,7 @@ msgid ""
 msgstr ""
 "Tiek ignorēta novecojusi opcija %(lineno)s. rindā:  opcija %(option)s ir "
 "novecojusi un vairs neko nedara.  Tā var tikt noņemta nākamajos laidienos, "
-"un tad kickstart izraisīs fatālu kļūdu.  Lūdzu, izmainiet kickstart failu, "
+"un tad kickstart izraisīs fatālu kļūdu.  Lūdzu, izmainiet kickstart datni, "
 "lai noņemtu šo opciju."
 
 #: ../pykickstart/options.py:136
@@ -159,14 +159,14 @@ msgid ""
 "\n"
 "%(msg)s\n"
 msgstr ""
-"Kickstart faila %(lineno)s. rindā radās šāda problēma:\n"
+"Kickstart datnes %(lineno)s. rindā radās šāda problēma:\n"
 "\n"
 "%(msg)s\n"
 
 #: ../pykickstart/errors.py:48
 #, python-format
 msgid "There was a problem reading from line %s of the kickstart file"
-msgstr "Nolasot kickstart faila %s. rindu, radās problēma"
+msgstr "Nolasot kickstart datnes %s. rindu, radās problēma"
 
 #: ../pykickstart/commands/snapshot.py:101
 msgid "Snapshot origin must be specified!"
@@ -396,7 +396,7 @@ msgid ""
 msgstr ""
 "Tiek ignorēta novecojusi opcija %s. rindā:  komanda zerombr vairs nepieņem "
 "nekādas opcijas.  Nākamajos laidienos tas izraisīs fatālu kickstart kļūdu.  "
-"Lūdzu, izmainiet kickstart failu, lai noņemtu visas opcijas."
+"Lūdzu, izmainiet kickstart datni, lai noņemtu visas opcijas."
 
 #: ../pykickstart/commands/bootloader.py:248
 msgid "--boot-drive accepts only one argument"
@@ -775,13 +775,13 @@ msgstr "Norādiet tikai vienu realm, kam pievienoties"
 
 #: ../tools/ksshell:147
 msgid "a basis file to use for seeding the kickstart data (optional)"
-msgstr "pamatfails kickstart datu sākotnējai aizpildīšanai (neobligāts)"
+msgstr "pamatdatne kickstart datu sākotnējai aizpildīšanai (neobligāts)"
 
 #: ../tools/ksshell:149
 msgid ""
 "the location to write the finished kickstart file, or stdout if not given"
 msgstr ""
-"vieta, kur ierakstīt pabeigto kickstart failu, vai stdout, ja nav norādīta"
+"vieta, kur ierakstīt pabeigto kickstart datni, vai stdout, ja nav norādīta"
 
 #: ../tools/ksshell:151 ../tools/ksvalidator:61
 msgid "version of kickstart syntax to validate against"
@@ -799,7 +799,7 @@ msgid ""
 "Warning:  The following error occurred when processing the input file:\n"
 "%s\n"
 msgstr ""
-"Brīdinājums:  apstrādājot ievades failu, radās šāda kļūda:\n"
+"Brīdinājums:  apstrādājot ievades datni, radās šāda kļūda:\n"
 "%s\n"
 
 #: ../tools/ksshell:219
@@ -847,7 +847,7 @@ msgstr "%s no komandas %s noņemtas šīs opcijas:"
 
 #: ../tools/ksflatten:38
 msgid "Path to kickstart config file"
-msgstr "Ceļš uz kickstart konfigurācijas failu"
+msgstr "Ceļš uz kickstart konfigurācijas datni"
 
 #: ../tools/ksflatten:40
 msgid "Kickstart version to use for interpreting config"
@@ -864,21 +864,21 @@ msgstr "Jānorāda saplacināmā konfigurācija"
 #: ../tools/ksflatten:57
 #, python-format
 msgid "Failed to read kickstart file '%s' : %s"
-msgstr "Neizdevās nolasīt kickstart failu „%s” : %s"
+msgstr "Neizdevās nolasīt kickstart datni „%s” : %s"
 
 #: ../tools/ksflatten:60
 #, python-format
 msgid "Failed to parse kickstart file '%s' : %s"
-msgstr "Neizdevās parsēt kickstart failu „%s” : %s"
+msgstr "Neizdevās parsēt kickstart datni „%s” : %s"
 
 #: ../tools/ksflatten:67
 #, python-format
 msgid "Failed to open output file '%s' : %s"
-msgstr "Neizdevās atvērt izvades failu „%s” : %s"
+msgstr "Neizdevās atvērt izvades datni „%s” : %s"
 
 #: ../tools/ksvalidator:51
 msgid "filename or URL to read from"
-msgstr "faila nosaukums vai URL, no kā lasīt"
+msgstr "datnes nosaukums vai URL, no kā lasīt"
 
 #: ../tools/ksvalidator:53
 msgid "halt after the first error or warning"
@@ -887,7 +887,7 @@ msgstr "apstāties pēc pirmās kļūdas vai brīdinājuma"
 #: ../tools/ksvalidator:56
 #, python-format
 msgid "parse include files when %%include is seen"
-msgstr "parsēt iekļautos failus, kad redzams %%include"
+msgstr "parsēt iekļautās datnes, kad redzams %%include"
 
 #: ../tools/ksvalidator:79
 #, python-format
@@ -904,14 +904,14 @@ msgid ""
 "File uses a deprecated option or command.\n"
 "%s"
 msgstr ""
-"Fails izmanto novecojušu opciju vai komandu.\n"
+"Datne izmanto novecojušu opciju vai komandu.\n"
 "%s"
 
 #: ../tools/ksvalidator:107
 msgid "General kickstart error in input file"
-msgstr "Vispārēja kickstart kļūda ievades failā"
+msgstr "Vispārēja kickstart kļūda ievades datnē"
 
 #: ../tools/ksvalidator:110
 #, python-format
 msgid "General error in input file:  %s"
-msgstr "Vispārēja kļūda ievades failā:  %s"
+msgstr "Vispārēja kļūda ievades datnē:  %s"
