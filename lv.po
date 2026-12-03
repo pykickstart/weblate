@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2022-08-16 09:30-0700\n"
-"PO-Revision-Date: 2026-11-23 18:18+0000\n"
+"PO-Revision-Date: 2026-12-03 16:50+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/"
 "pykickstart/rhel8-branch/lv/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12\n"
 
 #: ../pykickstart/commands/device.py:144
 #, python-format
@@ -231,7 +231,7 @@ msgstr ""
 #: ../pykickstart/commands/logvol.py:929
 #: ../pykickstart/commands/partition.py:749 ../pykickstart/commands/raid.py:799
 msgid "Btrfs file system is not supported"
-msgstr "Btrfs failu sistēma netiek atbalstīta"
+msgstr "Btrfs datņu sistēma netiek atbalstīta"
 
 #: ../pykickstart/commands/logvol.py:855
 msgid "Cache needs to have a list of (fast) PVs specified"
@@ -264,12 +264,12 @@ msgstr "Kļūda, piekļūstot URL „%s”"
 #: ../pykickstart/load.py:109
 #, python-format
 msgid "Error copying file: %s"
-msgstr "Kļūda, kopējot failu: %s"
+msgstr "Kļūda, kopējot datni: %s"
 
 #: ../pykickstart/load.py:99
 #, python-format
 msgid "Error opening file: %s"
-msgstr "Kļūda, atverot failu: %s"
+msgstr "Kļūda, atverot datni: %s"
 
 #: ../tools/ksvalidator.py:87
 #, python-format
@@ -288,22 +288,22 @@ msgstr "Kļūda, droši piekļūstot URL „%s”"
 #: ../pykickstart/load.py:66
 #, python-format
 msgid "Error writing file \"%s\":"
-msgstr "Kļūda, rakstot failu „%s”:"
+msgstr "Kļūda, rakstot datni „%s”:"
 
 #: ../tools/ksflatten.py:70
 #, python-format
 msgid "Failed to open output file '%(filename)s' : %(error_msg)s"
-msgstr "Neizdevās atvērt izvades failu „%(filename)s” : %(error_msg)s"
+msgstr "Neizdevās atvērt izvades datni „%(filename)s” : %(error_msg)s"
 
 #: ../tools/ksflatten.py:63
 #, python-format
 msgid "Failed to parse kickstart file '%(filename)s' : %(error_msg)s"
-msgstr "Neizdevās parsēt kickstart failu „%(filename)s” : %(error_msg)s"
+msgstr "Neizdevās parsēt kickstart datni „%(filename)s” : %(error_msg)s"
 
 #: ../tools/ksflatten.py:60
 #, python-format
 msgid "Failed to read kickstart file '%(filename)s' : %(error_msg)s"
-msgstr "Neizdevās nolasīt kickstart failu „%(filename)s” : %(error_msg)s"
+msgstr "Neizdevās nolasīt kickstart datni „%(filename)s” : %(error_msg)s"
 
 #: ../tools/ksvalidator.py:109
 #, python-format
@@ -311,17 +311,17 @@ msgid ""
 "File uses a deprecated option or command.\n"
 "%s"
 msgstr ""
-"Fails izmanto novecojušu opciju vai komandu.\n"
+"Datne izmanto novecojušu opciju vai komandu.\n"
 "%s"
 
 #: ../tools/ksvalidator.py:117
 #, python-format
 msgid "General error in input file:  %s"
-msgstr "Vispārēja kļūda ievades failā:  %s"
+msgstr "Vispārēja kļūda ievades datnē:  %s"
 
 #: ../tools/ksvalidator.py:114
 msgid "General kickstart error in input file"
-msgstr "Vispārēja kickstart kļūda ievades failā"
+msgstr "Vispārēja kickstart kļūda ievades datnē"
 
 #: ../pykickstart/parser.py:439
 msgid "Group cannot specify both --nodefaults and --optional"
@@ -346,7 +346,7 @@ msgid ""
 msgstr ""
 "Tiek ignorēta novecojusi komanda %(lineno)s. rindā:  komanda %(cmd)s ir "
 "novecojusi un vairs neko nedara.  Tā var tikt noņemta nākamajos laidienos, "
-"un tad kickstart izraisīs fatālu kļūdu.  Lūdzu, izmainiet kickstart failu, "
+"un tad kickstart izraisīs fatālu kļūdu.  Lūdzu, izmainiet kickstart datni, "
 "lai noņemtu šo komandu."
 
 #: ../pykickstart/options.py:190
@@ -359,7 +359,7 @@ msgid ""
 msgstr ""
 "Tiek ignorēta novecojusi opcija %(lineno)s. rindā:  opcija %(option)s ir "
 "novecojusi un vairs neko nedara.  Tā var tikt noņemta nākamajos laidienos, "
-"un tad kickstart izraisīs fatālu kļūdu.  Lūdzu, izmainiet kickstart failu, "
+"un tad kickstart izraisīs fatālu kļūdu.  Lūdzu, izmainiet kickstart datni, "
 "lai noņemtu šo opciju."
 
 #: ../pykickstart/commands/ignoredisk.py:165
@@ -372,7 +372,7 @@ msgid ""
 msgstr ""
 "Tiek ignorēta novecojusi opcija %s. rindā:  komanda ignoredisk vairs "
 "neatbalsta opciju --interactive.  Nākamajos laidienos tas izraisīs fatālu "
-"kickstart kļūdu. Lūdzu, izmainiet kickstart failu, lai noņemtu šo opciju."
+"kickstart kļūdu. Lūdzu, izmainiet kickstart datni, lai noņemtu šo opciju."
 
 #: ../pykickstart/commands/zerombr.py:62
 #, python-format
@@ -383,7 +383,7 @@ msgid ""
 msgstr ""
 "Tiek ignorēta novecojusi opcija %s. rindā:  komanda zerombr vairs nepieņem "
 "nekādas opcijas.  Nākamajos laidienos tas izraisīs fatālu kickstart kļūdu.  "
-"Lūdzu, izmainiet kickstart failu, lai noņemtu visas opcijas."
+"Lūdzu, izmainiet kickstart datni, lai noņemtu visas opcijas."
 
 #: ../pykickstart/parser.py:92
 #, python-format
@@ -620,7 +620,7 @@ msgstr "%s nepieciešami nodalījumi"
 
 #: ../tools/ksflatten.py:36
 msgid "Path to kickstart config file"
-msgstr "Ceļš uz kickstart konfigurācijas failu"
+msgstr "Ceļš uz kickstart konfigurācijas datni"
 
 #: ../pykickstart/commands/logvol.py:764
 msgid "Percentage must be between 0 and 100."
@@ -766,7 +766,7 @@ msgid ""
 "\n"
 "%(msg)s\n"
 msgstr ""
-"Kickstart faila %(lineno)s. rindā radās šāda problēma:\n"
+"Kickstart datnes %(lineno)s. rindā radās šāda problēma:\n"
 "\n"
 "%(msg)s\n"
 
@@ -829,7 +829,7 @@ msgstr "Komandas volgroup un mount nevar izmantot vienlaikus"
 #: ../pykickstart/errors.py:73
 #, python-format
 msgid "There was a problem reading from line %s of the kickstart file"
-msgstr "Nolasot kickstart faila %s. rindu, radās problēma"
+msgstr "Nolasot kickstart datnes %s. rindu, radās problēma"
 
 #: ../pykickstart/commands/logvol.py:851
 msgid "Thin volumes cannot be cached"
@@ -838,12 +838,12 @@ msgstr "Plānos sējumus nevar kešot"
 #: ../pykickstart/parser.py:97
 #, python-format
 msgid "Unable to open %%ksappend file: %s"
-msgstr "Neizdodas atvērt %%ksappend failu: %s"
+msgstr "Neizdodas atvērt %%ksappend datņu: %s"
 
 #: ../pykickstart/parser.py:125 ../pykickstart/parser.py:815
 #, python-format
 msgid "Unable to open input kickstart file: %s"
-msgstr "Neizdodas atvērt ievades kickstart failu: %s"
+msgstr "Neizdodas atvērt ievades kickstart datni: %s"
 
 #: ../pykickstart/commands/btrfs.py:218 ../pykickstart/commands/device.py:118
 #: ../pykickstart/commands/device.py:147
@@ -903,7 +903,7 @@ msgid ""
 "Warning:  The following error occurred when processing the input file:\n"
 "%s\n"
 msgstr ""
-"Brīdinājums:  apstrādājot ievades failu, radās šāda kļūda:\n"
+"Brīdinājums:  apstrādājot ievades datni, radās šāda kļūda:\n"
 "%s\n"
 
 #: ../pykickstart/commands/network.py:950
@@ -924,7 +924,7 @@ msgstr "Jānorāda divas sintakses versijas."
 
 #: ../tools/ksshell.py:146
 msgid "a basis file to use for seeding the kickstart data (optional)"
-msgstr "pamatfails kickstart datu sākotnējai aizpildīšanai (neobligāts)"
+msgstr "pamatdatne kickstart datu sākotnējai aizpildīšanai (neobligāts)"
 
 #: ../pykickstart/commands/autopart.py:423
 msgid "autopart --fstype cannot be used with --type=btrfs"
@@ -961,7 +961,7 @@ msgstr "komandai device nepieciešami divi argumenti: moduļa tips un nosaukums"
 
 #: ../tools/ksvalidator.py:52
 msgid "filename or URL to read from"
-msgstr "faila nosaukums vai URL, no kā lasīt"
+msgstr "datnes nosaukums vai URL, no kā lasīt"
 
 #: ../tools/ksvalidator.py:54
 msgid "halt after the first error or warning"
@@ -979,7 +979,7 @@ msgstr "uzskaitīt pieejamās kickstart sintakses versijas"
 #: ../tools/ksvalidator.py:57
 #, python-format
 msgid "parse include files when %%include is seen"
-msgstr "parsēt iekļautos failus, kad redzams %%include"
+msgstr "parsēt iekļautās datnes, kad redzams %%include"
 
 #: ../tools/ksvalidator.py:64
 msgid "show this help message and exit"
@@ -989,7 +989,7 @@ msgstr "parādīt šo palīdzības ziņojumu un iziet"
 msgid ""
 "the location to write the finished kickstart file, or stdout if not given"
 msgstr ""
-"vieta, kur ierakstīt pabeigto kickstart failu, vai stdout, ja nav norādīta"
+"vieta, kur ierakstīt pabeigto kickstart datni, vai stdout, ja nav norādīta"
 
 #: ../tools/ksshell.py:150 ../tools/ksvalidator.py:62
 msgid "version of kickstart syntax to validate against"
