@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2019-05-28 10:37-0400\n"
-"PO-Revision-Date: 2026-12-03 16:50+0000\n"
+"PO-Revision-Date: 2026-12-11 17:04+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/"
 "pykickstart/rhel7-branch/lv/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.12\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: ../pykickstart/base.py:187
 #, python-format
@@ -683,8 +683,8 @@ msgid ""
 "When using the <prefix>.<vlan id> interface name notation, <prefix> can't be "
 "equal to 'vlan'."
 msgstr ""
-"Izmantojot saskarnes nosaukuma pierakstu <priedēklis>.<vlan id>, "
-"<priedēklis> nedrīkst būt 'vlan'."
+"Izmantojot saskarnes nosaukuma pierakstu <prefikss>.<vlan id>, <prefikss> "
+"nedrīkst būt 'vlan'."
 
 #: ../pykickstart/commands/network.py:621
 msgid "If network --interfacename contains a '.', valid vlan id should follow."
